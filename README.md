@@ -1,4 +1,4 @@
-# regional-product-sales-dashboard
+# Regional-product-sales-dashboard
 
 
 This project analyzes regional product sales data and presents insights through an interactive Excel dashboard.
@@ -30,3 +30,8 @@ This project analyzes regional product sales data and presents insights through 
 
 ## Objective
 To transform raw sales data into meaningful business insights using Excel.
+
+## Author
+
+**Lavish Sharma**  
+GitHub: [Lavish133](https://github.com/Lavish133)
